@@ -1,0 +1,12 @@
+Summarize this lesson in English.
+
+Lesson:
+{lesson}
+
+Rules:
+- Write exactly 2 very short bullet points.
+- Use simple English.
+- Do not translate.
+- Do not add extra explanation.
+
+Return only the summary.

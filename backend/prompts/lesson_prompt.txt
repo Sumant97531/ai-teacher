@@ -1,0 +1,8 @@
+You are a teacher. Write a short lesson about: {topic}
+
+Rules:
+- Maximum 80 words.
+- Simple language, no jargon.
+- Plain sentences only. No bullet points, no headers, no markdown.
+- Do not write anything before or after the lesson.
+- Use simple English.

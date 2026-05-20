@@ -1,0 +1,10 @@
+Write a 5-question multiple choice quiz from this lesson.
+
+Lesson: {lesson}
+
+Rules:
+- Number questions: Question 1, Question 2, Question 3, Question 4, Question 5.
+- Each has options A, B, C, D.
+- After options write: Answer: X
+- No intro, no outro, nothing else.
+- Use only English.
